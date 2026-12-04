@@ -2,14 +2,21 @@
 
 Experimental only. Not the game.
 
-`opening.mp4` is five 15-second clips from the film generator, joined in story order.
+`opening.mp4` is 3 minutes 30 seconds. Fourteen clips, in this order:
 
-1. `clips/01-limo.mp4` — blindfold, scotch refused, cigarette, latte glass.
-2. `clips/02-lift.mp4` — the tree, the cement door, basement 55.
-3. `clips/03-room.mp4` — recliner, the booklet, the cigar, the drawing, the red dune.
-4. `clips/04-roof.mp4` — helmet on, the tube pod, the castle roof.
-5. `clips/05-stairs-ufo.mp4` — down the stairs, the saucer at the front.
+1. Blindfold in the moving limousine.
+2. Scotch. He says he doesn't drink.
+3. Cigarette and a latte glass. The car is moving.
+4. A dirt path on the side of a wooded hill. The door is under a tree, not on the hilltop.
+5. The lift. Basement 55, arrow down.
+6. "That's all you will ever know." "No one would believe me anyway."
+7. The recliner, the booklet, the eagle.
+8. The second guard lights a cigar in the shadow. The coordinates.
+9. Still in the office suit. Psychological trophies.
+10. The camera goes down onto the paper. He writes earth, wind, mountain.
+11. The paper blurs red and opens onto the dune.
+12. Helmet visor. He looks at his hands.
+13. The pod lands on the castle roof. The monitor.
+14. They run the roof and take the stairs.
 
-The pictures in `refs/` are what the generator was told to copy: the helmet-off face, the helmet-on soldier, the level-1 castle, and the level-1 saucer.
-
-The CIA suit, fedora, and civilian meshes were not photographed, so those three models are not in the picture. The face and the helmet are.
+He stays in the suit until the paper opens into Mars. The guards are American. The pictures in `refs/` are the face, the helmet, and the castle the generator was given.
